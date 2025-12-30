@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Пацієнт</string>
+    <string name="label_fullname">ПІБ:</string>
+    <string name="label_phone">Телефон:</string>
+    <string name="label_birthdate">Дата народження:</string>
+    <string name="label_visitdate">Дата звернення:</string>
+    <string name="label_specialization">Спеціалізація лікаря:</string>
+    <string name="button_save_call">Зберегти / Дзвінок (тримати)</string>
+    <string name="button_select_photo">Вибрати фото</string>
+    <string name="toast_saved">Дані збережено</string>
+    <string name="toast_no_phone">Номер телефону не вказаний</string>
+</resources>

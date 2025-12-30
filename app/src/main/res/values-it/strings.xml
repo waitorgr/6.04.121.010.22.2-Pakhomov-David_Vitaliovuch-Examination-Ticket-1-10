@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Paziente</string>
+    <string name="label_fullname">Nome completo:</string>
+    <string name="label_phone">Telefono:</string>
+    <string name="label_birthdate">Data di nascita:</string>
+    <string name="label_visitdate">Data della visita:</string>
+    <string name="label_specialization">Specializzazione del medico:</string>
+    <string name="button_save_call">Salva / Chiamata (tenere premuto)</string>
+    <string name="button_select_photo">Seleziona foto</string>
+    <string name="toast_saved">Dati salvati</string>
+    <string name="toast_no_phone">Numero di telefono non inserito</string>
+</resources>
